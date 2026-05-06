@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animal App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #333;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 10px auto;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      background: #4CAF50;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🐾 Animal Explorer</h1>
+
+  <div class="card" id="animalCard">
+    <h2>Click to see an animal</h2>
+  </div>
+
+  <button onclick="showAnimal()">Show Animal</button>
+
+  <script>
+    const animals = [
+      "Lion 🦁",
+      "Elephant 🐘",
+      "Tiger 🐅",
+      "Dog 🐶",
+      "Cat 🐱",
+      "Panda 🐼"
+    ];
+
+    function showAnimal() {
+      const random = animals[Math.floor(Math.random() * animals.length)];
+      document.getElementById("animalCard").innerHTML = "<h2>" + random + "</h2>";
+    }
+  </script>
+
+</body>
+</html>
